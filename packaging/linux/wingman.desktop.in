@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Wingman
+Comment=A small glowing desktop agent that listens, sees, clicks, types, and talks back
+Exec=@EXEC@
+TryExec=@TRYEXEC@
+Terminal=false
+Categories=Utility;
+StartupNotify=false

@@ -1,0 +1,4 @@
+[dev]
+patch = ["src/**/*.rs"]
+features = []
+bin = "wingman-rune"

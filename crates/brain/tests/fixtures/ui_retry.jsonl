@@ -1,0 +1,5 @@
+{"type":"extension_ui_request","id":"ui1","method":"confirm","title":"Allow?","message":"Click delete?"}
+{"type":"extension_ui_request","id":"ui2","method":"notify","message":"hi","notifyType":"info"}
+{"type":"auto_retry_start","attempt":1,"maxAttempts":3,"delayMs":2000,"errorMessage":"529 overloaded"}
+{"type":"some_future_event","foo":1}
+{"type":"message_end","message":{"role":"assistant","content":"Just text.","stopReason":"error","errorMessage":"boom","usage":{"input":10,"output":5}}}

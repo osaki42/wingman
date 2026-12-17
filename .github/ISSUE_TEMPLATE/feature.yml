@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest an idea, improvement, or new contribution area for Wingman.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion!
+
+        **Platform status:** macOS is the main target. Linux is a Hyprland/Wayland alpha. Windows hands are a compile-only stub, so Windows desktop control is not working yet.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem or limitation are you trying to solve?
+      placeholder: I'm trying to ... but ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe the change or feature you'd like to see.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the project does this relate to?
+      options:
+        - Brain / model providers
+        - Voice / speech-to-text / text-to-speech
+        - Main brain and tools
+        - Safety / approvals / stop controls
+        - macOS hands
+        - Linux hands (alpha)
+        - Windows hands
+        - Gemini Live
+        - UI / settings
+        - Docs
+        - Benchmarks
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: willingness-to-help
+    attributes:
+      label: Willingness to help
+      description: Would you be interested in contributing to this?
+      options:
+        - Yes, I can implement or test this
+        - Yes, I can help with review or testing
+        - Maybe, with guidance
+        - No, just suggesting
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Mockups, links, alternatives considered, or anything else that helps.
+    validations:
+      required: false

@@ -1,0 +1,103 @@
+name: Bug report
+description: Report something broken or not working as expected in Wingman.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug.
+
+        **Platform status:** macOS is the main target. Linux is a Hyprland/Wayland alpha. Windows hands are a compile-only stub and cannot control the desktop yet.
+
+        Please do **not** include API keys, tokens, passwords, or unredacted personal logs, screenshots, or microphone clips.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which platform are you running Wingman on?
+      options:
+        - macOS
+        - Linux (Hyprland/Wayland)
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: For example, macOS 15.2, Ubuntu 24.04, or Windows 11 23H2.
+      placeholder: macOS 15.2
+    validations:
+      required: true
+  - type: input
+    id: wingman-version
+    attributes:
+      label: Wingman version
+      description: Release version or commit SHA.
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: model-provider
+    attributes:
+      label: Model and voice
+      description: Which brain model/provider and voice or provider are you using?
+      placeholder: e.g. DeepSeek, OpenCode Go, Gemini TTS, Gemini Live
+    validations:
+      required: false
+  - type: dropdown
+    id: freedom
+    attributes:
+      label: Action approval mode
+      description: Which setting under Action approvals are you using?
+      options:
+        - Ask for risky things (default)
+        - Always ask
+        - Full access
+        - Not sure
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Reproduction steps
+      description: Steps to reproduce the bug.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs
+      description: |
+        Paste relevant, sanitized log excerpts if available.
+        On macOS, logs are at ~/Library/Logs/Wingman/wingman.log. Elsewhere, copy the terminal output.
+        If WINGMAN_DEBUG=1 was on, logs can contain model replies, tool arguments and results, and typed text. Redact secrets, personal paths, screen text, and private data before pasting.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy-confirmation
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I confirm this report contains no secrets (API keys, tokens, passwords) and no unredacted personal logs, paths, screen content, or microphone clips.
+          required: true

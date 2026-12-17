@@ -1,0 +1,6 @@
+{"id":"w1","type":"response","command":"get_state","success":true,"data":{"thinkingLevel":"low","isStreaming":false}}
+{"id":"w2","type":"response","command":"get_available_models","success":true,"data":{"models":[{"provider":"opencode-go","id":"deepseek-v4.1-flash","name":"deepseek-v4.1-flash","input":["text"]},{"provider":"openai-codex","id":"gpt-6.1-terra","name":"gpt-6.1-terra","input":["text","image"]}]}}
+{"id":"w3","type":"response","command":"get_available_thinking_levels","success":true,"data":{"levels":["off","minimal","low","medium","high"]}}
+{"id":"w4","type":"response","command":"set_model","success":false,"error":"Model not found: invalid/model"}
+{"id":"w5","type":"response","command":"set_model","success":true,"data":{"provider":"opencode-go","id":"deepseek-v4.1-flash"}}
+{"type":"response","command":"parse","success":false,"error":"Failed to parse command: Unexpected token"}

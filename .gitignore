@@ -1,0 +1,6 @@
+/target
+/resources/stt
+/resources/kokoro
+/resources/pi
+latency.jsonl
+/resources/ort

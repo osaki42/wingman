@@ -1,0 +1,19 @@
+[package]
+name = "wingman-ears"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+sha2 = "0.11"
+wingman-core = { path = "../core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+cpal = "0.18"
+# 0.16 keeps the simple slice-based Resampler API (`process`, `process_partial`).
+rubato = "0.16"
+# Static prebuilt sherpa-onnx native libs are fetched by its build script.
+sherpa-onnx = "2.0"
+
+[dev-dependencies]
+hound = "3.5"

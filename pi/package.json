@@ -1,0 +1,12 @@
+{
+  "name": "wingman-pi-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Wingman Pi extension: calls the Wingman app's loopback HTTP hands API.",
+  "main": "wingman.ts",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
